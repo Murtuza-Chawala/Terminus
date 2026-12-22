@@ -6,13 +6,11 @@
 
 Find a command, understand its syntax, build pipelines visually, and practice in a browser-based sandbox.
 
-[Source repository](https://github.com/Murtuza-Chawala/Terminus) · [Features](#features) · [Architecture](#architecture) · [Run locally](#run-locally)
+[**Open live app →**](https://murtuza-chawala.github.io/Terminus/) · [Features](#features) · [Architecture](#architecture) · [Run locally](#run-locally)
 
 `React 19` · `TypeScript` · `Vite` · `Tailwind CSS`
 
 </div>
-
-> **Hosted preview:** The current GitHub Pages deployment needs a compiled production build. Run locally using the steps below until it is updated.
 
 ## Why Terminus?
 
@@ -70,6 +68,8 @@ To produce a static build:
 npm run build
 npm run preview
 ```
+
+GitHub Pages serves a compiled build from the `gh-pages` branch. Use `npm run build -- --base=./` when rebuilding the static deployment, without any API key in the browser bundle.
 
 The built-in command reference and simulator do not require a private API key. The existing optional Gemini integration reads a locally configured environment variable at build time.
 
